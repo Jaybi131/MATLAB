@@ -1,0 +1,6 @@
+function [z] = fun_f(x, y)
+% FIXME: Funktion f implementieren
+z = -1 ./ (2 + (x - 6).^2 + (y - 3).^2) ...
+    -1 ./ (3 + (x + 2).^2 + (y + 5).^2) ...
+    -1 ./ (4 + (x + 5).^2 + (y - 6).^2);
+end
